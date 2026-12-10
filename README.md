@@ -29,6 +29,7 @@ This repository implements a backtesting workflow in **`backtrader`** for a mult
 * Kraken's public OHLC endpoint typically returns up to ~720 most recent committed bars plus the active forming candle per request, which are parsed into UTC-derived naive timestamps and passed into `bt.feeds.PandasData`.
 
 ### Repository Structure
+```text
 macd-long-term-investment/
 ├── .env                          # Local runtime configuration & optional keys (git-ignored)
 ├── .env.example                  # Sample environment variable template
