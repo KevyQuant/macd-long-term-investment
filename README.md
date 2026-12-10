@@ -40,6 +40,39 @@ macd-long-term-investment/
     └── MacdBackTest1D5Y.py
    # Backtrader strategy, runner, JSON logger & metrics report
 
+Trade Logging & Performance Metrics
+JSON Trade Ledger (db_data/)
+Before a fresh backtest run, prior state logs in db_data/conditional_trades_eth.json are reset, and each completed BUY or SELL order appends an entry containing:
+
+timestamp (bar timestamp)
+
+action (BUY or SELL)
+
+close (executed price)
+
+volume (executed ETH size)
+
+avg_entry (recorded on SELL exits)
+
+macd, signal, and macd_hist values at execution
+
+kraken_fee (commission charged by the broker model)
+
+Summary Report Metrics
+Upon completion, the runner prints a performance summary covering:
+
+Starting Capital & Ending Portfolio Value
+
+Cumulative Net Profit (in currency and percentage return)
+
+Maximum Drawdown (percentage and dollar peak-to-trough drop)
+
+Sharpe Ratio (risk-free rate set to 0.0 in the analyzer configuration)
+
+Trade Breakdown: Total completed trades, winning trades, losing trades, and win rate (%)
+
+
+Running the Project
 
 python3 -m venv .venv
 source .venv/bin/activate
