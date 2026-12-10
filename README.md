@@ -85,9 +85,8 @@ macd-long-term-investment/
 ├── kraken_source.py              # Kraken OHLC fetcher, indicator helpers & paper ledger
 ├── README.md                     # Project documentation
 ├── requirements.txt              # Python dependencies
-└── tests/
-    └── backtest_macd_source.py   # Backtrader strategy, runner, JSON logger & metrics report
-
+└── Backtest/
+    └── MacdBackTest1D5y.py   # Backtrader strategy, runner, JSON logger & metrics report   
 ```
 
 ---
