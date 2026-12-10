@@ -1,0 +1,291 @@
+Downloading historical daily data for ETH-USD (5-year window, 1d timeframe)...
+Starting Daily Portfolio Value: $1,000,000.00
+2022-01-31 |  [BUY SIGNAL] MACD Cross UP triggered at $2,688.28
+2022-02-01 |  BUY EXECUTED | Price: $2,687.90 | Cost: $134,394.95 | Fee: $161.27
+2022-02-01 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $2,687.90
+2022-02-20 |  [SELL BLOCKED] MACD cross down met, but price ($2,628.65) is below fee clearance threshold ($2,694.35). Holding position.
+2022-03-01 |  [BUY SIGNAL] MACD Cross UP triggered at $2,972.49
+2022-03-02 |  BUY EXECUTED | Price: $2,972.47 | Cost: $148,623.60 | Fee: $178.35
+2022-03-02 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $2,830.19
+2022-03-07 |  [SELL BLOCKED] MACD cross down met, but price ($2,497.77) is below fee clearance threshold ($2,836.98). Holding position.
+2022-03-17 |  [BUY SIGNAL] MACD Cross UP triggered at $2,814.85
+2022-03-18 |  BUY EXECUTED | Price: $2,814.43 | Cost: $140,721.73 | Fee: $168.87
+2022-03-18 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $2,824.94
+2022-04-07 |  [SELL SIGNAL] MACD Cross Down & Price ($3,233.27) >= Required Clearance ($2,831.71)
+2022-04-08 |  SELL EXECUTED | Price: $3,233.27 | Avg Entry Was: $2,824.94 | Revenue: $423,740.27 | Fee: $581.99
+2022-05-23 |  [BUY SIGNAL] MACD Cross UP triggered at $1,972.18
+2022-05-24 |  BUY EXECUTED | Price: $1,972.39 | Cost: $98,619.54 | Fee: $118.34
+2022-05-24 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,972.39
+2022-06-13 |  [SELL BLOCKED] MACD cross down met, but price ($1,204.58) is below fee clearance threshold ($1,977.12). Holding position.
+2022-06-24 |  [BUY SIGNAL] MACD Cross UP triggered at $1,226.84
+2022-06-25 |  BUY EXECUTED | Price: $1,226.72 | Cost: $61,336.24 | Fee: $73.60
+2022-06-25 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $1,599.56
+2022-08-05 |  [SELL SIGNAL] MACD Cross Down & Price ($1,732.25) >= Required Clearance ($1,603.40)
+2022-08-06 |  SELL EXECUTED | Price: $1,732.66 | Avg Entry Was: $1,599.56 | Revenue: $159,955.78 | Fee: $207.92
+2022-08-09 |  [BUY SIGNAL] MACD Cross UP triggered at $1,703.03
+2022-08-10 |  BUY EXECUTED | Price: $1,702.91 | Cost: $85,145.32 | Fee: $102.17
+2022-08-10 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,702.91
+2022-08-10 |  [SELL SIGNAL] MACD Cross Down & Price ($1,851.74) >= Required Clearance ($1,706.99)
+2022-08-11 |  SELL EXECUTED | Price: $1,851.83 | Avg Entry Was: $1,702.91 | Revenue: $85,145.32 | Fee: $111.11
+2022-08-11 |  [BUY SIGNAL] MACD Cross UP triggered at $1,881.22
+2022-08-12 |  BUY EXECUTED | Price: $1,880.90 | Cost: $94,044.96 | Fee: $112.85
+2022-08-12 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,880.90
+2022-08-18 |  [SELL BLOCKED] MACD cross down met, but price ($1,847.01) is below fee clearance threshold ($1,885.41). Holding position.
+2022-09-08 |  [BUY SIGNAL] MACD Cross UP triggered at $1,635.35
+2022-09-09 |  BUY EXECUTED | Price: $1,635.19 | Cost: $81,759.39 | Fee: $98.11
+2022-09-09 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $1,758.04
+2022-09-16 |  [SELL BLOCKED] MACD cross down met, but price ($1,432.45) is below fee clearance threshold ($1,762.26). Holding position.
+2022-10-01 |  [BUY SIGNAL] MACD Cross UP triggered at $1,311.64
+2022-10-02 |  BUY EXECUTED | Price: $1,311.75 | Cost: $65,587.67 | Fee: $78.71
+2022-10-02 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $1,609.28
+2022-11-09 |  [SELL BLOCKED] MACD cross down met, but price ($1,100.17) is below fee clearance threshold ($1,613.14). Holding position.
+2022-11-27 |  [BUY SIGNAL] MACD Cross UP triggered at $1,195.13
+2022-11-28 |  BUY EXECUTED | Price: $1,194.96 | Cost: $59,748.02 | Fee: $71.70
+2022-11-28 |  [POSITION UPDATE] Total Tranches: 4 | Weighted Avg Entry: $1,505.70
+2022-12-17 |  [SELL BLOCKED] MACD cross down met, but price ($1,188.15) is below fee clearance threshold ($1,509.31). Holding position.
+2022-12-26 |  [BUY SIGNAL] MACD Cross UP triggered at $1,226.97
+2022-12-27 |  BUY EXECUTED | Price: $1,226.99 | Cost: $61,349.35 | Fee: $73.62
+2022-12-27 |  [POSITION UPDATE] Total Tranches: 5 | Weighted Avg Entry: $1,449.96
+2022-12-29 |  [SELL BLOCKED] MACD cross down met, but price ($1,201.60) is below fee clearance threshold ($1,453.44). Holding position.
+2023-01-03 |  [BUY SIGNAL] MACD Cross UP triggered at $1,214.78
+2023-01-04 |  BUY EXECUTED | Price: $1,214.72 | Cost: $60,735.93 | Fee: $72.88
+2023-01-04 |  [POSITION UPDATE] Total Tranches: 6 | Weighted Avg Entry: $1,410.75
+2023-01-28 |  [SELL SIGNAL] MACD Cross Down & Price ($1,572.44) >= Required Clearance ($1,414.14)
+2023-01-29 |  SELL EXECUTED | Price: $1,572.63 | Avg Entry Was: $1,410.75 | Revenue: $423,225.32 | Fee: $566.15
+2023-02-18 |  [BUY SIGNAL] MACD Cross UP triggered at $1,691.82
+2023-02-19 |  BUY EXECUTED | Price: $1,691.68 | Cost: $84,584.01 | Fee: $101.50
+2023-02-19 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,691.68
+2023-02-24 |  [SELL BLOCKED] MACD cross down met, but price ($1,608.37) is below fee clearance threshold ($1,695.74). Holding position.
+2023-03-14 |  [BUY SIGNAL] MACD Cross UP triggered at $1,703.51
+2023-03-15 |  BUY EXECUTED | Price: $1,705.19 | Cost: $85,259.50 | Fee: $102.31
+2023-03-15 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $1,698.44
+2023-04-21 |  [SELL SIGNAL] MACD Cross Down & Price ($1,850.00) >= Required Clearance ($1,702.51)
+2023-04-22 |  SELL EXECUTED | Price: $1,849.29 | Avg Entry Was: $1,698.44 | Revenue: $169,843.51 | Fee: $221.91
+2023-05-24 |  [BUY SIGNAL] MACD Cross UP triggered at $1,800.10
+2023-05-25 |  BUY EXECUTED | Price: $1,799.85 | Cost: $89,992.26 | Fee: $107.99
+2023-05-25 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,799.85
+2023-06-08 |  [SELL SIGNAL] MACD Cross Down & Price ($1,846.30) >= Required Clearance ($1,804.16)
+2023-06-09 |  SELL EXECUTED | Price: $1,846.08 | Avg Entry Was: $1,799.85 | Revenue: $89,992.26 | Fee: $110.76
+2023-06-21 |  [BUY SIGNAL] MACD Cross UP triggered at $1,891.01
+2023-06-22 |  BUY EXECUTED | Price: $1,889.79 | Cost: $94,489.72 | Fee: $113.39
+2023-06-22 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $1,889.79
+2023-07-08 |  [SELL BLOCKED] MACD cross down met, but price ($1,865.54) is below fee clearance threshold ($1,894.33). Holding position.
+2023-07-14 |  [BUY SIGNAL] MACD Cross UP triggered at $1,939.35
+2023-07-15 |  BUY EXECUTED | Price: $1,939.13 | Cost: $96,956.48 | Fee: $116.35
+2023-07-15 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $1,914.46
+2023-07-19 |  [SELL BLOCKED] MACD cross down met, but price ($1,889.01) is below fee clearance threshold ($1,919.06). Holding position.
+2023-08-11 |  [BUY SIGNAL] MACD Cross UP triggered at $1,847.12
+2023-08-12 |  BUY EXECUTED | Price: $1,847.17 | Cost: $92,358.60 | Fee: $110.83
+2023-08-12 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $1,892.03
+2023-08-16 |  [SELL BLOCKED] MACD cross down met, but price ($1,805.66) is below fee clearance threshold ($1,896.57). Holding position.
+2023-08-30 |  [BUY SIGNAL] MACD Cross UP triggered at $1,705.11
+2023-08-31 |  BUY EXECUTED | Price: $1,705.36 | Cost: $85,268.23 | Fee: $102.32
+2023-08-31 |  [POSITION UPDATE] Total Tranches: 4 | Weighted Avg Entry: $1,845.37
+2023-09-12 |  [SELL BLOCKED] MACD cross down met, but price ($1,592.43) is below fee clearance threshold ($1,849.79). Holding position.
+2023-09-14 |  [BUY SIGNAL] MACD Cross UP triggered at $1,626.97
+2023-09-15 |  BUY EXECUTED | Price: $1,626.87 | Cost: $81,343.51 | Fee: $97.61
+2023-09-15 |  [POSITION UPDATE] Total Tranches: 5 | Weighted Avg Entry: $1,801.67
+2023-10-10 |  [SELL BLOCKED] MACD cross down met, but price ($1,567.71) is below fee clearance threshold ($1,805.99). Holding position.
+2023-10-21 |  [BUY SIGNAL] MACD Cross UP triggered at $1,629.30
+2023-10-22 |  BUY EXECUTED | Price: $1,629.30 | Cost: $81,464.89 | Fee: $97.76
+2023-10-22 |  [POSITION UPDATE] Total Tranches: 6 | Weighted Avg Entry: $1,772.94
+2023-11-17 |  [SELL SIGNAL] MACD Cross Down & Price ($1,961.28) >= Required Clearance ($1,777.19)
+2023-11-18 |  SELL EXECUTED | Price: $1,961.67 | Avg Entry Was: $1,772.94 | Revenue: $531,881.42 | Fee: $706.20
+2023-12-04 |  [BUY SIGNAL] MACD Cross UP triggered at $2,243.22
+2023-12-05 |  BUY EXECUTED | Price: $2,243.09 | Cost: $112,154.63 | Fee: $134.59
+2023-12-05 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $2,243.09
+2023-12-13 |  [SELL SIGNAL] MACD Cross Down & Price ($2,260.65) >= Required Clearance ($2,248.48)
+2023-12-14 |  SELL EXECUTED | Price: $2,260.74 | Avg Entry Was: $2,243.09 | Revenue: $112,154.63 | Fee: $135.64
+2023-12-29 |  [BUY SIGNAL] MACD Cross UP triggered at $2,300.69
+2023-12-30 |  BUY EXECUTED | Price: $2,300.40 | Cost: $115,019.98 | Fee: $138.02
+2023-12-30 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $2,300.40
+2023-12-30 |  [SELL BLOCKED] MACD cross down met, but price ($2,292.07) is below fee clearance threshold ($2,305.92). Holding position.
+2024-01-03 |  [BUY SIGNAL] MACD Cross UP triggered at $2,210.76
+2024-01-04 |  BUY EXECUTED | Price: $2,210.53 | Cost: $110,526.45 | Fee: $132.63
+2024-01-04 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $2,255.46
+2024-01-04 |  [SELL SIGNAL] MACD Cross Down & Price ($2,269.04) >= Required Clearance ($2,260.88)
+2024-01-05 |  SELL EXECUTED | Price: $2,269.41 | Avg Entry Was: $2,255.46 | Revenue: $225,546.44 | Fee: $272.33
+2024-01-11 |  [BUY SIGNAL] MACD Cross UP triggered at $2,619.62
+2024-01-12 |  BUY EXECUTED | Price: $2,619.18 | Cost: $130,958.85 | Fee: $157.15
+2024-01-12 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $2,619.18
+2024-01-21 |  [SELL BLOCKED] MACD cross down met, but price ($2,453.91) is below fee clearance threshold ($2,625.46). Holding position.
+2024-02-07 |  [BUY SIGNAL] MACD Cross UP triggered at $2,423.75
+2024-02-08 |  BUY EXECUTED | Price: $2,424.08 | Cost: $121,204.00 | Fee: $145.44
+2024-02-08 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $2,521.63
+2024-03-16 |  [SELL SIGNAL] MACD Cross Down & Price ($3,522.86) >= Required Clearance ($2,527.68)
+2024-03-17 |  SELL EXECUTED | Price: $3,523.03 | Avg Entry Was: $2,521.63 | Revenue: $252,162.85 | Fee: $422.76
+2024-04-09 |  [BUY SIGNAL] MACD Cross UP triggered at $3,505.16
+2024-04-10 |  BUY EXECUTED | Price: $3,505.16 | Cost: $175,257.80 | Fee: $210.31
+2024-04-10 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $3,505.16
+2024-04-13 |  [SELL BLOCKED] MACD cross down met, but price ($3,004.90) is below fee clearance threshold ($3,513.57). Holding position.
+2024-04-24 |  [BUY SIGNAL] MACD Cross UP triggered at $3,139.81
+2024-04-25 |  BUY EXECUTED | Price: $3,139.62 | Cost: $156,981.21 | Fee: $188.38
+2024-04-25 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $3,322.39
+2024-05-02 |  [SELL BLOCKED] MACD cross down met, but price ($2,988.17) is below fee clearance threshold ($3,330.36). Holding position.
+2024-05-05 |  [BUY SIGNAL] MACD Cross UP triggered at $3,137.25
+2024-05-06 |  BUY EXECUTED | Price: $3,137.51 | Cost: $156,875.51 | Fee: $188.25
+2024-05-06 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $3,260.76
+2024-05-09 |  [SELL BLOCKED] MACD cross down met, but price ($3,036.02) is below fee clearance threshold ($3,268.59). Holding position.
+2024-05-16 |  [BUY SIGNAL] MACD Cross UP triggered at $2,945.13
+2024-05-17 |  BUY EXECUTED | Price: $2,945.14 | Cost: $147,256.85 | Fee: $176.71
+2024-05-17 |  [POSITION UPDATE] Total Tranches: 4 | Weighted Avg Entry: $3,181.86
+2024-06-04 |  [SELL SIGNAL] MACD Cross Down & Price ($3,812.52) >= Required Clearance ($3,189.49)
+2024-06-05 |  SELL EXECUTED | Price: $3,812.56 | Avg Entry Was: $3,181.86 | Revenue: $636,371.37 | Fee: $915.01
+2024-07-14 |  [BUY SIGNAL] MACD Cross UP triggered at $3,244.08
+2024-07-15 |  BUY EXECUTED | Price: $3,246.13 | Cost: $162,306.58 | Fee: $194.77
+2024-07-15 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $3,246.13
+2024-07-27 |  [SELL BLOCKED] MACD cross down met, but price ($3,247.61) is below fee clearance threshold ($3,253.92). Holding position.
+2024-08-15 |  [BUY SIGNAL] MACD Cross UP triggered at $2,570.09
+2024-08-16 |  BUY EXECUTED | Price: $2,570.09 | Cost: $128,504.26 | Fee: $154.21
+2024-08-16 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $2,908.11
+2024-09-02 |  [SELL BLOCKED] MACD cross down met, but price ($2,538.19) is below fee clearance threshold ($2,915.09). Holding position.
+2024-09-03 |  [BUY SIGNAL] MACD Cross UP triggered at $2,420.60
+2024-09-04 |  BUY EXECUTED | Price: $2,420.19 | Cost: $121,009.62 | Fee: $145.21
+2024-09-04 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $2,745.47
+2024-09-04 |  [SELL BLOCKED] MACD cross down met, but price ($2,448.98) is below fee clearance threshold ($2,752.06). Holding position.
+2024-09-12 |  [BUY SIGNAL] MACD Cross UP triggered at $2,361.78
+2024-09-13 |  BUY EXECUTED | Price: $2,361.74 | Cost: $118,087.05 | Fee: $141.70
+2024-09-13 |  [POSITION UPDATE] Total Tranches: 4 | Weighted Avg Entry: $2,649.54
+2024-10-03 |  [SELL BLOCKED] MACD cross down met, but price ($2,349.79) is below fee clearance threshold ($2,655.90). Holding position.
+2024-10-15 |  [BUY SIGNAL] MACD Cross UP triggered at $2,606.02
+2024-10-16 |  BUY EXECUTED | Price: $2,606.02 | Cost: $130,300.98 | Fee: $156.36
+2024-10-16 |  [POSITION UPDATE] Total Tranches: 5 | Weighted Avg Entry: $2,640.83
+2024-10-25 |  [SELL BLOCKED] MACD cross down met, but price ($2,435.93) is below fee clearance threshold ($2,647.17). Holding position.
+2024-10-31 |  [BUY SIGNAL] MACD Cross UP triggered at $2,515.80
+2024-11-01 |  BUY EXECUTED | Price: $2,515.87 | Cost: $125,793.52 | Fee: $150.95
+2024-11-01 |  [POSITION UPDATE] Total Tranches: 6 | Weighted Avg Entry: $2,620.01
+2024-11-01 |  [SELL BLOCKED] MACD cross down met, but price ($2,511.89) is below fee clearance threshold ($2,626.29). Holding position.
+2024-11-08 |  [BUY SIGNAL] MACD Cross UP triggered at $2,962.30
+2024-11-09 |  BUY EXECUTED | Price: $2,962.79 | Cost: $148,139.55 | Fee: $177.77
+2024-11-09 |  [POSITION UPDATE] Total Tranches: 7 | Weighted Avg Entry: $2,668.98
+2024-11-21 |  [SELL SIGNAL] MACD Cross Down & Price ($3,361.05) >= Required Clearance ($2,675.38)
+2024-11-22 |  SELL EXECUTED | Price: $3,360.65 | Avg Entry Was: $2,668.98 | Revenue: $934,141.55 | Fee: $1,411.47
+2024-11-22 |  [BUY SIGNAL] MACD Cross UP triggered at $3,331.60
+2024-11-23 |  BUY EXECUTED | Price: $3,331.65 | Cost: $166,582.28 | Fee: $199.90
+2024-11-23 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $3,331.65
+2024-12-11 |  [SELL SIGNAL] MACD Cross Down & Price ($3,832.82) >= Required Clearance ($3,339.64)
+2024-12-12 |  SELL EXECUTED | Price: $3,833.17 | Avg Entry Was: $3,331.65 | Revenue: $166,582.28 | Fee: $229.99
+2025-01-04 |  [BUY SIGNAL] MACD Cross UP triggered at $3,657.71
+2025-01-05 |  BUY EXECUTED | Price: $3,657.74 | Cost: $182,887.16 | Fee: $219.46
+2025-01-05 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $3,657.74
+2025-01-10 |  [SELL BLOCKED] MACD cross down met, but price ($3,267.49) is below fee clearance threshold ($3,666.52). Holding position.
+2025-01-18 |  [BUY SIGNAL] MACD Cross UP triggered at $3,305.79
+2025-01-19 |  BUY EXECUTED | Price: $3,305.40 | Cost: $165,269.90 | Fee: $198.32
+2025-01-19 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $3,481.57
+2025-01-20 |  [SELL BLOCKED] MACD cross down met, but price ($3,278.04) is below fee clearance threshold ($3,489.93). Holding position.
+2025-01-22 |  [BUY SIGNAL] MACD Cross UP triggered at $3,240.22
+2025-01-23 |  BUY EXECUTED | Price: $3,240.48 | Cost: $162,023.77 | Fee: $194.43
+2025-01-23 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $3,401.21
+2025-01-28 |  [SELL BLOCKED] MACD cross down met, but price ($3,077.11) is below fee clearance threshold ($3,409.37). Holding position.
+2025-02-01 |  [BUY SIGNAL] MACD Cross UP triggered at $3,118.33
+2025-02-02 |  BUY EXECUTED | Price: $3,118.61 | Cost: $155,930.58 | Fee: $187.12
+2025-02-02 |  [POSITION UPDATE] Total Tranches: 4 | Weighted Avg Entry: $3,330.56
+2025-02-02 |  [SELL BLOCKED] MACD cross down met, but price ($2,868.69) is below fee clearance threshold ($3,338.55). Holding position.
+2025-02-15 |  [BUY SIGNAL] MACD Cross UP triggered at $2,693.56
+2025-02-16 |  BUY EXECUTED | Price: $2,693.56 | Cost: $134,678.12 | Fee: $161.61
+2025-02-16 |  [POSITION UPDATE] Total Tranches: 5 | Weighted Avg Entry: $3,203.16
+2025-02-27 |  [SELL BLOCKED] MACD cross down met, but price ($2,305.48) is below fee clearance threshold ($3,210.85). Holding position.
+2025-03-18 |  [BUY SIGNAL] MACD Cross UP triggered at $1,932.54
+2025-03-19 |  BUY EXECUTED | Price: $1,932.54 | Cost: $96,627.23 | Fee: $115.95
+2025-03-19 |  [POSITION UPDATE] Total Tranches: 6 | Weighted Avg Entry: $2,991.39
+2025-04-07 |  [SELL BLOCKED] MACD cross down met, but price ($1,555.24) is below fee clearance threshold ($2,998.57). Holding position.
+2025-04-15 |  [BUY SIGNAL] MACD Cross UP triggered at $1,588.63
+2025-04-16 |  BUY EXECUTED | Price: $1,589.03 | Cost: $79,451.55 | Fee: $95.34
+2025-04-16 |  [POSITION UPDATE] Total Tranches: 7 | Weighted Avg Entry: $2,791.05
+2025-05-24 |  [SELL BLOCKED] MACD cross down met, but price ($2,530.65) is below fee clearance threshold ($2,797.75). Holding position.
+2025-06-12 |  [BUY SIGNAL] MACD Cross UP triggered at $2,651.80
+2025-06-13 |  BUY EXECUTED | Price: $2,651.92 | Cost: $132,595.78 | Fee: $159.11
+2025-06-13 |  [POSITION UPDATE] Total Tranches: 8 | Weighted Avg Entry: $2,773.66
+2025-06-13 |  [SELL BLOCKED] MACD cross down met, but price ($2,579.49) is below fee clearance threshold ($2,780.32). Holding position.
+2025-07-01 |  [BUY SIGNAL] MACD Cross UP triggered at $2,405.79
+2025-07-02 |  BUY EXECUTED | Price: $2,405.86 | Cost: $120,292.87 | Fee: $144.35
+2025-07-02 |  [POSITION UPDATE] Total Tranches: 9 | Weighted Avg Entry: $2,732.79
+2025-07-02 |  [SELL BLOCKED] MACD cross down met, but price ($2,571.34) is below fee clearance threshold ($2,739.35). Holding position.
+2025-07-03 |  [BUY SIGNAL] MACD Cross UP triggered at $2,591.01
+2025-07-04 |  BUY EXECUTED | Price: $2,590.85 | Cost: $129,542.29 | Fee: $155.45
+2025-07-04 |  [POSITION UPDATE] Total Tranches: 10 | Weighted Avg Entry: $2,718.60
+2025-07-31 |  [SELL SIGNAL] MACD Cross Down & Price ($3,696.71) >= Required Clearance ($2,725.12)
+2025-08-01 |  SELL EXECUTED | Price: $3,696.14 | Avg Entry Was: $2,718.60 | Revenue: $1,359,299.24 | Fee: $2,217.69
+2025-08-10 |  [BUY SIGNAL] MACD Cross UP triggered at $4,254.22
+2025-08-11 |  BUY EXECUTED | Price: $4,254.23 | Cost: $212,711.57 | Fee: $255.25
+2025-08-11 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $4,254.23
+2025-08-20 |  [SELL SIGNAL] MACD Cross Down & Price ($4,334.50) >= Required Clearance ($4,264.44)
+2025-08-21 |  SELL EXECUTED | Price: $4,334.57 | Avg Entry Was: $4,254.23 | Revenue: $212,711.57 | Fee: $260.07
+2025-08-24 |  [BUY SIGNAL] MACD Cross UP triggered at $4,779.65
+2025-08-25 |  BUY EXECUTED | Price: $4,779.77 | Cost: $238,988.48 | Fee: $286.79
+2025-08-25 |  [POSITION UPDATE] Total Tranches: 1 | Weighted Avg Entry: $4,779.77
+2025-08-26 |  [SELL BLOCKED] MACD cross down met, but price ($4,600.43) is below fee clearance threshold ($4,791.24). Holding position.
+2025-09-13 |  [BUY SIGNAL] MACD Cross UP triggered at $4,668.18
+2025-09-14 |  BUY EXECUTED | Price: $4,668.17 | Cost: $233,408.57 | Fee: $280.09
+2025-09-14 |  [POSITION UPDATE] Total Tranches: 2 | Weighted Avg Entry: $4,723.97
+2025-09-20 |  [SELL BLOCKED] MACD cross down met, but price ($4,482.27) is below fee clearance threshold ($4,735.31). Holding position.
+2025-10-03 |  [BUY SIGNAL] MACD Cross UP triggered at $4,514.87
+2025-10-04 |  BUY EXECUTED | Price: $4,514.91 | Cost: $225,745.46 | Fee: $270.89
+2025-10-04 |  [POSITION UPDATE] Total Tranches: 3 | Weighted Avg Entry: $4,654.28
+2025-10-11 |  [SELL BLOCKED] MACD cross down met, but price ($3,750.61) is below fee clearance threshold ($4,665.45). Holding position.
+2025-10-27 |  [BUY SIGNAL] MACD Cross UP triggered at $4,120.12
+2025-10-28 |  BUY EXECUTED | Price: $4,120.27 | Cost: $206,013.75 | Fee: $247.22
+2025-10-28 |  [POSITION UPDATE] Total Tranches: 4 | Weighted Avg Entry: $4,520.78
+2025-11-04 |  [SELL BLOCKED] MACD cross down met, but price ($3,292.57) is below fee clearance threshold ($4,531.63). Holding position.
+2025-11-26 |  [BUY SIGNAL] MACD Cross UP triggered at $3,027.81
+2025-11-27 |  BUY EXECUTED | Price: $3,027.80 | Cost: $151,389.95 | Fee: $181.67
+2025-11-27 |  [POSITION UPDATE] Total Tranches: 5 | Weighted Avg Entry: $4,222.18
+2025-12-18 |  [SELL BLOCKED] MACD cross down met, but price ($2,827.07) is below fee clearance threshold ($4,232.32). Holding position.
+2025-12-23 |  [BUY SIGNAL] MACD Cross UP triggered at $2,963.37
+2025-12-24 |  BUY EXECUTED | Price: $2,962.92 | Cost: $148,146.13 | Fee: $177.78
+2025-12-24 |  [POSITION UPDATE] Total Tranches: 6 | Weighted Avg Entry: $4,012.31
+2025-12-26 |  [SELL BLOCKED] MACD cross down met, but price ($2,925.75) is below fee clearance threshold ($4,021.94). Holding position.
+2025-12-28 |  [BUY SIGNAL] MACD Cross UP triggered at $2,948.57
+2025-12-29 |  BUY EXECUTED | Price: $2,948.56 | Cost: $147,427.95 | Fee: $176.91
+2025-12-29 |  [POSITION UPDATE] Total Tranches: 7 | Weighted Avg Entry: $3,860.34
+2026-01-21 |  [SELL BLOCKED] MACD cross down met, but price ($2,978.90) is below fee clearance threshold ($3,869.61). Holding position.
+2026-02-15 |  [BUY SIGNAL] MACD Cross UP triggered at $1,966.04
+2026-02-16 |  BUY EXECUTED | Price: $1,965.92 | Cost: $98,296.16 | Fee: $117.96
+2026-02-16 |  [POSITION UPDATE] Total Tranches: 8 | Weighted Avg Entry: $3,623.54
+2026-03-27 |  [SELL BLOCKED] MACD cross down met, but price ($1,991.27) is below fee clearance threshold ($3,632.24). Holding position.
+2026-04-06 |  [BUY SIGNAL] MACD Cross UP triggered at $2,107.76
+2026-04-07 |  BUY EXECUTED | Price: $2,107.78 | Cost: $105,389.25 | Fee: $126.47
+2026-04-07 |  [POSITION UPDATE] Total Tranches: 9 | Weighted Avg Entry: $3,455.12
+2026-04-25 |  [SELL BLOCKED] MACD cross down met, but price ($2,318.83) is below fee clearance threshold ($3,463.42). Holding position.
+2026-06-15 |  [BUY SIGNAL] MACD Cross UP triggered at $1,794.96
+2026-06-16 |  BUY EXECUTED | Price: $1,794.94 | Cost: $89,746.90 | Fee: $107.70
+2026-06-16 |  [POSITION UPDATE] Total Tranches: 10 | Weighted Avg Entry: $3,289.11
+2026-06-28 |  [SELL BLOCKED] MACD cross down met, but price ($1,570.36) is below fee clearance threshold ($3,297.00). Holding position.
+2026-06-30 |  [BUY SIGNAL] MACD Cross UP triggered at $1,569.58
+2026-07-01 |  BUY EXECUTED | Price: $1,569.91 | Cost: $78,495.48 | Fee: $94.19
+2026-07-01 |  [POSITION UPDATE] Total Tranches: 11 | Weighted Avg Entry: $3,132.81
+2026-07-30 |  [SELL BLOCKED] MACD cross down met, but price ($1,917.37) is below fee clearance threshold ($3,140.33). Holding position.
+2026-08-20 |  [BUY SIGNAL] MACD Cross UP triggered at $2,326.38
+2026-08-21 |  BUY EXECUTED | Price: $2,326.38 | Cost: $116,319.12 | Fee: $139.58
+2026-08-21 |  [POSITION UPDATE] Total Tranches: 12 | Weighted Avg Entry: $3,065.61
+2026-09-02 |  [SELL BLOCKED] MACD cross down met, but price ($2,391.50) is below fee clearance threshold ($3,072.97). Holding position.
+2026-09-21 |  [BUY SIGNAL] MACD Cross UP triggered at $2,776.47
+2026-09-22 |  BUY EXECUTED | Price: $2,776.58 | Cost: $138,829.02 | Fee: $166.59
+2026-09-22 |  [POSITION UPDATE] Total Tranches: 13 | Weighted Avg Entry: $3,043.38
+2026-09-29 |  [SELL BLOCKED] MACD cross down met, but price ($2,676.72) is below fee clearance threshold ($3,050.68). Holding position.
+2026-11-05 |  [BUY SIGNAL] MACD Cross UP triggered at $2,234.48
+2026-11-06 |  BUY EXECUTED | Price: $2,234.48 | Cost: $111,723.82 | Fee: $134.07
+2026-11-06 |  [POSITION UPDATE] Total Tranches: 14 | Weighted Avg Entry: $2,985.60
+2026-11-09 |  [SELL BLOCKED] MACD cross down met, but price ($2,131.50) is below fee clearance threshold ($2,992.77). Holding position.
+2026-11-27 |  [BUY SIGNAL] MACD Cross UP triggered at $1,661.08
+2026-11-28 |  BUY EXECUTED | Price: $1,661.08 | Cost: $83,054.16 | Fee: $99.66
+2026-11-28 |  [POSITION UPDATE] Total Tranches: 15 | Weighted Avg Entry: $2,897.30
+2026-12-06 |  [SELL BLOCKED] MACD cross down met, but price ($1,431.27) is below fee clearance threshold ($2,904.25). Holding position.
+2026-12-10 |  [BUY SIGNAL] MACD Cross UP triggered at $1,459.10
+
+==================================================
+=== DAILY BACKTEST PERFORMANCE REPORT (MACD) ===
+==================================================
+Starting Capital:        $1,000,000.00
+Ending Portfolio Value:  $1,096,531.27
+Cumulative Net Profit:   $+96,531.27 (+9.65%)
+--------------------------------------------------
+Max Drawdown (%):        55.95%
+Max Drawdown ($):        $1,267,934.72
+Sharpe Ratio:            0.200
+--------------------------------------------------
+Total Completed Trades:  16
+Winning Trades:          15
+Losing Trades:           0
+Win Rate:                93.8%
+==================================================
